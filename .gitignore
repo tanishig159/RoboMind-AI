@@ -24,7 +24,14 @@ outputs/*.png
 outputs/perception/*.png
 !outputs/perception/scene_detection.png
 
+# Generated visual grounding test outputs (retain single demo image outputs/grounding/grounded_scene.png)
+outputs/grounding/tests/
+outputs/grounding/tests_phase46/
+outputs/grounding/*.png
+!outputs/grounding/grounded_scene.png
+
 # Temporary files
+output.txt
 *.tmp
 *.bak
 *.temp
