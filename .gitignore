@@ -1,0 +1,51 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# MuJoCo & application logs
+MUJOCO_LOG.TXT
+*.log
+logs/
+
+# Generated test outputs (retain single demo image outputs/perception/scene_detection.png)
+outputs/perception/tests/
+outputs/*.png
+outputs/perception/*.png
+!outputs/perception/scene_detection.png
+
+# Temporary files
+*.tmp
+*.bak
+*.temp
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows and macOS OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+desktop.ini
+.DS_Store
+
+# Environment variables, secrets, and credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
